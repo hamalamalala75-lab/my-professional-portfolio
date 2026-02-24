@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Derrick Ochieng | Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        header {
+            background: #1f2937;
+            color: white;
+            padding: 40px 20px;
+        }
+        section {
+            padding: 40px 20px;
+        }
+        .card {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #111827;
+            color: white;
+            padding: 20px;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Derrick Ochieng</h1>
+    <p>Data Analyst | Web Developer | Business Owner</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a graduate in Applied Statistics with Computing.
+            Skilled in SQL, Data Analysis, Excel, and Web Development.
+            Passionate about solving real-world problems using data.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>📊 IPL Data Dashboard</h3>
+        <p>Built an Excel dashboard analyzing player and team performance.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌐 Personal Website</h3>
+        <p>Designed and deployed using GitHub Pages.</p>
+    </div>
+
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: youremail@gmail.com</p>
+        <p>GitHub: <a href="#">github.com/yourusername</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Derrick Ochieng. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
